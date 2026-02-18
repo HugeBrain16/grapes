@@ -1,0 +1,7 @@
+{
+    "exception": [
+        "RtAudio",
+        "Chromium",
+        "WEBRTC VoiceEngine"
+    ]
+}
