@@ -2,6 +2,11 @@
     "exception": [
         "RtAudio",
         "Chromium",
-        "WEBRTC VoiceEngine"
+        "WEBRTC VoiceEngine",
+        "Forkgram",
+        "Kotatogram Desktop",
+        "Mumble",
+        "Element",
+        "Element-Nightly"
     ]
 }
